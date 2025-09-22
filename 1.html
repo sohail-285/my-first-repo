@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Animation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background-color: #f9f9f9;
+    }
+
+    /* Navigation links */
+    a {
+      margin: 10px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    /* Hero section fade-in animation */
+    .hero {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s ease-out forwards;
+      animation-delay: 0.5s;
+      padding: 40px 20px;
+    }
+
+    /* Hero image animation */
+    .hero-image {
+      max-width: 90%;
+      height: auto;
+      margin-top: 20px;
+      transition: transform 0.5s ease;
+    }
+
+    .hero-image:hover {
+      transform: scale(1.03);
+    }
+
+    /* Button animation */
+    .btn, button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #387ed1;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover, button:hover {
+      background-color: #265ea3;
+    }
+
+    /* Keyframes */
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <img src="logo.png" alt="Logo">
+  <a href="#">Signup</a>
+  <a href="#">About</a>
+  <a href="#">Products</a>
+  <a href="#">Pricing</a>
+  <a href="#">Support</a>
+  <img src="" alt="">
+
+  <h1>Invest in everything</h1>
+  <p>Online platform to invest stocks</p>
+  <button>Signup</button>
+
+  <main>
+    <section class="hero">
+      <img src="https://zerodha.com/static/images/landing.png" alt="Zerodha Dashboard Preview" class="hero-image">
+      <h1>Invest in everything</h1>
+      <p>Online platform to invest in stocks, derivatives, mutual funds, ETFs, bonds, and more.</p>
+      <a href="#" class="btn">Sign up for free</a>
+    </section>
+  </main>
+
+</body>
+</html>
